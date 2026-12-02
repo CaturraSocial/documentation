@@ -1,0 +1,38 @@
+---
+icon: square-user
+---
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+
+# Profile
+
+## Update Profile
+
+<mark style={{'color':'purple'}}>PATCH</mark> `/profile`
+
+### Scopes
+
+> <mark style={{'color':'yellow'}}>user.get</mark>, <mark style={{'color':'yellow'}}>user.edit</mark>
+
+### Body
+
+| Name | Type | Notes |
+| - | - | - |
+| username | String | Can only use `a-z`, `A-Z`, `0-9`, `-`, `_`, Max 20 length |
+| display_name | String | Can use any English character, Max 30 length |
+| bio | String | Max 100 Characters |
+| avatar | File | Max 5 MB |
+| banner | File | Max 10 MB |
+
+### Response
+
+<Tabs>
+<TabItem value="200" label="200">
+```json
+{
+    "user": {"user object"}
+}
+```
+</TabItem>
+</Tabs>

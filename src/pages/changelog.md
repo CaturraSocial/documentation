@@ -24,6 +24,20 @@ layout:
 
 # Changelog
 
+## V26.12.02
+
+#### What's Changed
+
+* Added new Application standards to our Terms of Service https://caturra.app/legal/standards
+* Application manage page
+  * Allows for an easier way to update application information.
+* Application domains can now be verified to show ownership of redirected domains.
+* Applications can now add their own TOS and PP links.
+* Updated our Authorise Page.
+* Added PFP, Banner and Application Icon Uploads.
+
+***
+
 ## V26.07.22a
 
 #### What's Changed
